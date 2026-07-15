@@ -1,0 +1,5 @@
+Selección: El ciudadano elige una plantilla de petición preconfigurada por ejemplo, Reparación de la luz de la calle.
+Geolocalización: El usuario confirma su ubicación en el mapa y el sistema adjunta automáticamente los datos del lugar correspondiente.
+Firma: El ciudadano firma digitalmente con un solo clic para identificar su usuario.
+Envío: El sistema genera el documento formal en PDF y lo envía de manera automática al correo electrónico de la mesa de entradas de la alcaldía.
+Seguimiento: La plataforma entrega al ciudadano un código para consultar el estado del trámite en línea. 

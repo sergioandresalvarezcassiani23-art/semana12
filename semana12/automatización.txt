@@ -1,0 +1,33 @@
+========================================================================
+DESCRIPCIÓN DE AUTOMATIZACIÓN: NOTIFICACIÓN DE NUEVAS CAUSAS
+========================================================================
+
+Herramienta: 
+Telegram Bot API
+
+1. EVENTO QUE ACTIVA LA AUTOMATIZACIÓN
+------------------------------------------------------------------------
+El flujo se activa de forma automática inmediatamente después de que un 
+ciudadano presiona el botón "Publicar" y la causa queda registrada con 
+éxito en la base de datos.
+
+2. MENSAJE QUE SE ENVÍA
+------------------------------------------------------------------------
+Se envía un mensaje automático al canal público de Telegram con el 
+siguiente formato:
+
+"📢 ¡Nueva causa creada en la plataforma!
+📌 Título: [Insertar título de la causa]
+📅 Fecha: [Insertar fecha de creación]
+🔗 Lee más y apoya aquí: [Insertar enlace web de la causa]"
+
+3. INFORMACIÓN QUE NO DEBE ENVIARSE POR SEGURIDAD
+------------------------------------------------------------------------
+Para proteger la privacidad de los usuarios bajo normativas de protección 
+de datos, queda estrictamente prohibido incluir estos mensajes a toda costa.
+- Datos de identidad (Nombres reales del creador, cédulas, RUN/DNI).
+- Datos de contacto (Correos electrónicos, números de teléfono).
+- Datos de ubicación exacta (Direcciones particulares, coordenadas de domicilios).
+- Comentarios de moderación internos o estados de validación sensibles.
+========================================================================
+ 

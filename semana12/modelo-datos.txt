@@ -1,0 +1,32 @@
+========================================================================
+MODELO DE DATOS BÁSICO: SISTEMA PETICIÓN EN 3 CLICS
+========================================================================
+
+ENTIDAD 1: Causa
+------------------------------------------------------------------------
+Descripción: Almacena la información principal de la petición creada por el ciudadano.
+
+Campos:
+- id: Entero (Clave Primaria, Autoincremental) -> Identificador único de la causa.
+- titulo: Texto (Máx. 150 caracteres) -> Nombre corto o resumen de la petición.
+- descripcion: Texto Largo (Blob/Text) -> Detalle completo del problema y la solicitud.
+- fecha: Fecha/Hora -> Día y momento exacto en que se publicó la causa.
+
+
+ENTIDAD 2: Apoyo
+------------------------------------------------------------------------
+Descripción: Registra las firmas o respaldos que los ciudadanos otorgan a una causa.
+
+Campos:
+- id: Entero (Clave Primaria, Autoincremental) -> Identificador único del voto o firma.
+- causa_id: Entero (Clave Foránea) -> Vincula el apoyo con el 'id' de la Causa correspondiente.
+- nombre: Texto (Víax. 100 caracteres) -> Nombre completo del ciudadano que apoya.
+- fecha: Fecha/Hora -> Día y momento exacto en que se realizó el apoyo.
+
+
+RELACIÓN ENTRE ENTIDADES
+------------------------------------------------------------------------
+- Una "Causa" puede tener muchos "Apoyos" vinculados (Relación 1 a Muchos).
+- Un "Apoyo" pertenece obligatoriamente a una única "Causa".
+========================================================================
+ 
